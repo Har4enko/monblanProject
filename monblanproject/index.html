@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Monblan Project</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Flatpickr CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="header__center">
+        <div class="header__images">
+          <img class="header__image" src="./assets/top.svg" alt="image" />
+          <img class="header__logo" src="./assets/logo.svg" alt="image" />
+        </div>
+        <div class="header__top">
+          <h1 class="header__title">monblanproject</h1>
+          <p class="header__date">Start on <span id="current-date"></span></p>
+        </div>
+
+        <div class="header__stats">
+          <div class="header__stat">
+            <span class="header__stat-number">870</span>
+            <span class="header__stat-label">posts</span>
+          </div>
+          <div class="header__stat">
+            <span class="header__stat-number">11,787</span>
+            <span class="header__stat-label">followers</span>
+          </div>
+          <div class="header__stat">
+            <span class="header__stat-number">112</span>
+            <span class="header__stat-label">following</span>
+          </div>
+        </div>
+
+        <div class="header__dates">
+          Date
+          <label class="header__label">
+            <input
+              type="text"
+              id="date1"
+              class="header__datepicker"
+              placeholder="From"
+            />
+          </label>
+          <label class="header__label">
+            <input
+              type="text"
+              id="date2"
+              class="header__datepicker"
+              placeholder="Select date"
+            />
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main">
+      <div class="main__container">
+        <div class="view-toggle">
+          <button class="view-toggle__btn" data-view="list">List</button>
+          <button
+            class="view-toggle__btn view-toggle__btn--active"
+            data-view="grid"
+          >
+            Grid
+          </button>
+        </div>
+
+        <div class="content content--grid" id="content"></div>
+
+        <div class="load-more-container">
+          <button id="loadMoreBtn" class="load-more__btn">Load More</button>
+        </div>
+      </div>
+      <img src="./assets/page.svg" alt="image" class="body-image" />
+    </main>
+
+    <!-- Scripts JS -->
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
